@@ -1,0 +1,82 @@
+.container {
+    text-align: center;
+    background-color: rgb(87, 82, 82);
+    color: white;
+    width: 100%;
+    height: 97vh;
+    display: auto;
+
+
+    border: 2px solid black;
+}
+
+
+
+button {
+    color: white;
+    padding: 8px 16px;
+    margin: 5px;
+    border: 2px solid white;
+    background-color: grey;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.shiv{
+    background-color: rgb(83, 86, 91);
+    height: 8vh;
+    width: 20%;
+    padding-top: 10px;
+    border: 2px dotted white;
+    border-radius: 5px;
+    text-align: center;
+    margin-left: 600px;
+}
+button:hover {
+    background-color: rgb(90, 147, 90);
+}
+
+.delete {
+    padding: 6px 16px;
+    background-color: #ad1457;
+    color: #fff;
+    border: 2px solid white;
+    border-radius: 5px;
+    margin-left: 10px;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+}
+
+.delete:hover {
+    background-color: red;
+    color: #fff;
+    
+}
+
+input:hover {
+    padding: 10px 10px;
+    border-radius: 5px;
+    border: 2px solid black;
+    margin: 5px;
+}
+
+ul{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-left: 30%;
+}
+
+li {
+    background: #424242;
+    list-style: none;
+    width: 500px;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 15px;
+    font-size: 16px;
+    font-weight: 600;
+}
